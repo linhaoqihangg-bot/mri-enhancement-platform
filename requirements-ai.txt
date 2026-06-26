@@ -1,0 +1,6 @@
+# Optional dependencies for real model inference.
+# Install these only when you are ready to load a trained super-resolution model.
+torch>=2.8,<3
+monai[fire]>=1.5,<2
+onnxruntime>=1.22,<2
+nibabel>=5.3,<6

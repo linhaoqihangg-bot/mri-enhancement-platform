@@ -1,0 +1,8 @@
+# 建议单独创建 Python 3.10/3.11 环境安装，不要混进当前 MRI 项目的 Python 3.14 环境。
+# 用法：
+#   py -3.11 -m venv .venv-face
+#   .venv-face\Scripts\python.exe -m pip install -r requirements-face-insightface.txt
+insightface==0.7.3
+onnxruntime>=1.17,<2
+opencv-python>=4.8,<5
+numpy>=1.26,<3

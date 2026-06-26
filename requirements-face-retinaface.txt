@@ -1,0 +1,10 @@
+# 严格 RetinaFace 检测 + ArcFace 比对模式，依赖较重。
+# 建议单独创建 Python 3.10/3.11 环境安装。
+# 用法：
+#   py -3.11 -m venv .venv-face
+#   .venv-face\Scripts\python.exe -m pip install -r requirements-face-retinaface.txt
+deepface>=0.0.93
+retina-face>=0.0.17
+tf-keras>=2.16
+opencv-python>=4.8,<5
+numpy>=1.26,<3
